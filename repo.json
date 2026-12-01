@@ -1,0 +1,84 @@
+{
+  "repo": "ThinkPad-X-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad X",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad X (9 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/Yoga 370",
+      "slug": "thinkpad-x-yoga-370-efi",
+      "title_en": "ThinkPad X Yoga 370",
+      "folder": "ThinkPad-X-Yoga-370",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X13",
+      "slug": "thinkpad-x13-efi",
+      "title_en": "ThinkPad X13",
+      "folder": "ThinkPad-X13",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X230",
+      "slug": "thinkpad-x230-efi",
+      "title_en": "ThinkPad X230",
+      "folder": "ThinkPad-X230",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X240",
+      "slug": "thinkpad-x240-efi",
+      "title_en": "ThinkPad X240",
+      "folder": "ThinkPad-X240",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X260",
+      "slug": "thinkpad-x260-efi",
+      "title_en": "ThinkPad X260",
+      "folder": "ThinkPad-X260",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X270",
+      "slug": "thinkpad-x270-efi",
+      "title_en": "ThinkPad X270",
+      "folder": "ThinkPad-X270",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X280",
+      "slug": "thinkpad-x280-efi",
+      "title_en": "ThinkPad X280",
+      "folder": "ThinkPad-X280",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X380 Yoga",
+      "slug": "thinkpad-x380-yoga-efi",
+      "title_en": "ThinkPad X380 Yoga",
+      "folder": "ThinkPad-X380-Yoga",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/X/X390 T490 T490s",
+      "slug": "thinkpad-x390-t490-t490s-efi",
+      "title_en": "ThinkPad X390 T490 T490s",
+      "folder": "ThinkPad-X390-T490-T490s",
+      "version": "1.0.8"
+    }
+  ]
+}
