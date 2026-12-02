@@ -17,15 +17,15 @@
 
 ## Supported Models
 
-- **ThinkPad X Yoga 370** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X-Yoga-370-EFI.7z) · [Details](https://ocboot.com/thinkpad-x-yoga-370-efi/)
-- **ThinkPad X13** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X13-EFI.7z) · [Details](https://ocboot.com/thinkpad-x13-efi/)
-- **ThinkPad X230** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X230-EFI.7z) · [Details](https://ocboot.com/thinkpad-x230-efi/)
-- **ThinkPad X240** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X240-EFI.7z) · [Details](https://ocboot.com/thinkpad-x240-efi/)
-- **ThinkPad X260** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X260-EFI.7z) · [Details](https://ocboot.com/thinkpad-x260-efi/)
-- **ThinkPad X270** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X270-EFI.7z) · [Details](https://ocboot.com/thinkpad-x270-efi/)
-- **ThinkPad X280** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X280-EFI.7z) · [Details](https://ocboot.com/thinkpad-x280-efi/)
-- **ThinkPad X380 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X380-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-x380-yoga-efi/)
-- **ThinkPad X390 T490 T490s** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X390-T490-T490s-EFI.7z) · [Details](https://ocboot.com/thinkpad-x390-t490-t490s-efi/)
+- **ThinkPad X Yoga 370** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X-Yoga-370-EFI.7z) · [Details](https://ocboot.com/thinkpad-x-yoga-370-hackintosh-efi/)
+- **ThinkPad X13** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X13-EFI.7z) · [Details](https://ocboot.com/thinkpad-x13-hackintosh-efi/)
+- **ThinkPad X230** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X230-EFI.7z) · [Details](https://ocboot.com/thinkpad-x230-hackintosh-efi/)
+- **ThinkPad X240** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X240-EFI.7z) · [Details](https://ocboot.com/thinkpad-x240-hackintosh-efi/)
+- **ThinkPad X260** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X260-EFI.7z) · [Details](https://ocboot.com/thinkpad-x260-hackintosh-efi/)
+- **ThinkPad X270** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X270-EFI.7z) · [Details](https://ocboot.com/thinkpad-x270-hackintosh-efi/)
+- **ThinkPad X280** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X280-EFI.7z) · [Details](https://ocboot.com/thinkpad-x280-hackintosh-efi/)
+- **ThinkPad X380 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X380-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-x380-yoga-hackintosh-efi/)
+- **ThinkPad X390 T490 T490s** — [EFI Download](https://github.com/ocboot/ThinkPad-X-Hackintosh-EFI/releases/download/latest/ThinkPad-X390-T490-T490s-EFI.7z) · [Details](https://ocboot.com/thinkpad-x390-t490-t490s-hackintosh-efi/)
 
 ## Installation Guide
 
